@@ -1,258 +1,197 @@
 {
-  "generado": "2026-11-30T22:48:22-03:00",
+  "generado": "2026-12-02T07:42:48-03:00",
   "fuente": "https://dise.udec.cl/?q=node/171",
-  "hoy": "2026-11-30",
-  "total_dias": 21,
+  "hoy": "2026-12-02",
+  "total_dias": 16,
   "dias": [
     {
-      "fecha": "2026-11-02",
-      "dia_semana": "lunes",
-      "ensalada": "Lechuga/brocoli",
-      "alternativa_1": "Asado de vacuno a la olla con Quifaros al aglio",
-      "alternativa_2": "Vienesas con Arvejas guisadas",
-      "postres": [
-        "Jalea limón con yogurt",
-        "Pera"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-03",
+      "fecha": "2026-12-01",
       "dia_semana": "martes",
-      "ensalada": "Mix Repollo",
-      "alternativa_1": "Sandwich ave/lechuga/tomate/Mayo con Porcion papas fritas",
-      "alternativa_2": "Juliana de cerdo con Arroz curry",
+      "ensalada": "Crema de choclo",
+      "alternativa_1": "Pescado a la chorrillana con Puré mixto",
+      "alternativa_2": "Salteado de verduras y cerdo con Arroz al curry",
       "postres": [
-        "Kiwis macerados con crema",
+        "Mote con huesillos",
         "Helado"
       ],
       "hay_menu": true
     },
     {
-      "fecha": "2026-11-04",
-      "dia_semana": "miércoles",
-      "ensalada": "Lechuga/choclo",
-      "alternativa_1": "Merluza apanada con Papas mayo",
-      "alternativa_2": "Pavo al jugo con Espirales al pesto",
-      "postres": [
-        "Sémola con leche y caramelo",
-        "Jalea frambuesa con merengue"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-05",
-      "dia_semana": "jueves",
-      "ensalada": "Consomé de vacuno",
-      "alternativa_1": "1/2 zapallitos italiano relleno con verduras con Arroz húngaro",
-      "alternativa_2": "Hamburguesa de vacuno napolitana con Puré de garbanzos",
-      "postres": [
-        "Plátano",
-        "Budín diplomático con manjar y coco rallado"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-06",
-      "dia_semana": "viernes",
-      "ensalada": "Zanahoria /coliflor",
-      "alternativa_1": "Longaniza con Porotos tipo granados",
-      "alternativa_2": "Soufflé de atún con Puré Leonesa",
-      "postres": [
-        "Tutti fruti",
-        "Panacota de duraznos con mermelada de durazno"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-09",
-      "dia_semana": "lunes",
-      "ensalada": "Pepino con choclo",
-      "alternativa_1": "Merluza apanada con Arroz primavera",
-      "alternativa_2": "Vienesas con Lentejas guisadas",
-      "postres": [
-        "Helado",
-        "Naranja"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-10",
-      "dia_semana": "martes",
-      "ensalada": "Crema de espárragos",
-      "alternativa_1": "Lasaña de pollo pesto",
-      "alternativa_2": "Macluwa de cerdo",
-      "postres": [
-        "Puré de Pera con crema pastelera",
-        "Pie de limón"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-11",
-      "dia_semana": "miércoles",
-      "ensalada": "Lechuga con tomate",
-      "alternativa_1": "Budín de verduras con Papas rústicas",
-      "alternativa_2": "Huevos fritos a la mexicana con Puré de Arvejas",
-      "postres": [
-        "Porridge con mermelada",
-        "Jalea mosaico"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-12",
-      "dia_semana": "jueves",
-      "ensalada": "Repollo blanco con cilantro",
-      "alternativa_1": "Chuleta de cerdo en salsa mostaza con Arroz criollo",
-      "alternativa_2": "Croqueta de pescado en salsa puerro con Puré a la piedra",
-      "postres": [
-        "Plátano",
-        "Helado"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-13",
-      "dia_semana": "viernes",
-      "ensalada": "Ensalada surtida",
-      "alternativa_1": "Completo italiano con Papas fritas",
-      "alternativa_2": "Croqueta de carne con queso mozarella con Espirales en salsa",
-      "postres": [
-        "Macedonia",
-        "Flan de vainilla c/ssa chocolate"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-16",
-      "dia_semana": "lunes",
-      "ensalada": "Lechuga /poroto verde",
-      "alternativa_1": "Strogonoff de vacuno con Corbatitas a la zanahoria",
-      "alternativa_2": "Hamburguesa de pollo escabechada con Puré de garbanzos",
-      "postres": [
-        "Jalea bicolor con leche condensada",
-        "Pera"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-17",
-      "dia_semana": "martes",
-      "ensalada": "Sopa de pollo /sémola",
-      "alternativa_1": "Pescado escabechado con Papas dado",
-      "alternativa_2": "Tortilla acelga/zanahoria con Arroz árabe",
-      "postres": [
-        "Compota de manzana",
-        "Helado"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-18",
+      "fecha": "2026-12-02",
       "dia_semana": "miércoles",
       "ensalada": "Tomate a la chilena",
-      "alternativa_1": "Chapsui de pollo con Pastelera de choclo",
-      "alternativa_2": "Salsa boloñesa con Spaghetti al perejil",
+      "alternativa_1": "Zapallito italiano relleno de verduras con Pastelera de choclo",
+      "alternativa_2": "Curry de garbanzos /longaniza con Papas rústicas",
       "postres": [
-        "Leche asada",
-        "Jalea con sémola y crema pastelera"
+        "Calzones rotos",
+        "Flan de frutilla con salsa frambuesa"
       ],
       "hay_menu": true
     },
     {
-      "fecha": "2026-11-19",
+      "fecha": "2026-12-03",
       "dia_semana": "jueves",
-      "ensalada": "Ensalada de col con mojo",
-      "alternativa_1": "Ropa vieja con Arroz y frijoles negros",
-      "alternativa_2": "Lechon asado con Puré de zapallo",
+      "ensalada": "Lechuga/zanahoria",
+      "alternativa_1": "Pollo asado con Coditos en salsa",
+      "alternativa_2": "Chapsui de vacuno con Arroz chaufa",
       "postres": [
-        "Natilla de chocolate casera c/ crema y fresas",
-        "Tortica de morón"
+        "Compota de pera",
+        "Bicolor sémola /jalea con crema chantilly"
       ],
       "hay_menu": true
     },
     {
-      "fecha": "2026-11-20",
+      "fecha": "2026-12-04",
       "dia_semana": "viernes",
-      "ensalada": "Ensalada toscana",
-      "alternativa_1": "Vienesas salteadas con Guiso de lentejas y verduras - papa cubo",
-      "alternativa_2": "Budin de pescado con Arroz a la italiana",
+      "ensalada": "Mix repollo",
+      "alternativa_1": "Hamburguesa de vacuno napolitana con Puré de arvejas",
+      "alternativa_2": "Tortilla de pescado con Panaché de verduras",
       "postres": [
-        "Merengon de plátano con maní",
-        "Flan de frutilla con coco rallado"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-23",
-      "dia_semana": "lunes",
-      "ensalada": "Repollo blanco/ Zanahoria",
-      "alternativa_1": "Goulash vacuno con Puré de papas",
-      "alternativa_2": "Longaniza con Porotos con mazamorra",
-      "postres": [
-        "Helado",
-        "Manzana"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-24",
-      "dia_semana": "martes",
-      "ensalada": "Crema de champiñones",
-      "alternativa_1": "Budín de zapallitos con Papas al gratin",
-      "alternativa_2": "Chuleta de cerdo cazadora con Espirales del huerto",
-      "postres": [
-        "Leche nevada",
-        "Jalea mosaico"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-25",
-      "dia_semana": "miércoles",
-      "ensalada": "Apio c/choclo",
-      "alternativa_1": "Hamburgesa vacuno con Arvejitas guisadas",
-      "alternativa_2": "Merluza a la vizcaina con Arroz sol",
-      "postres": [
-        "Compota de ciruela y manzana",
-        "Queque mármol con azúcar flor"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-26",
-      "dia_semana": "jueves",
-      "ensalada": "Mix repollo cilantro",
-      "alternativa_1": "Lomo de cerdo con miel y tomillo con Charquicán de verduras",
-      "alternativa_2": "Asado alemán con Corbatitas perejil",
-      "postres": [
-        "Plátano",
-        "Arroz con leche con chocolate rallado"
-      ],
-      "hay_menu": true
-    },
-    {
-      "fecha": "2026-11-27",
-      "dia_semana": "viernes",
-      "ensalada": "Lechuga/rabanitos",
-      "alternativa_1": "Sánd.Hamburguesa /queso/tomate con Porción papas fritas",
-      "alternativa_2": "Pollo Trutro al jugo con Arroz primavera",
-      "postres": [
-        "Natilla suspiro limeño con salsa chocolate",
+        "Cerezas",
         "Helado"
       ],
       "hay_menu": true
     },
     {
-      "fecha": "2026-11-30",
-      "dia_semana": "lunes",
-      "ensalada": "Lechuga/ coliflor",
-      "alternativa_1": "Spaguetti a la parisien",
-      "alternativa_2": "Huevo frito/vienesa con Lentejas a la parmesana",
+      "fecha": "2026-12-09",
+      "dia_semana": "miércoles",
+      "ensalada": "Crema de champiñón",
+      "alternativa_1": "Chuleta de cerdo a la cazadora con Spaghetti al gratín",
+      "alternativa_2": "Merluza apanada Arroz árabe",
       "postres": [
-        "Jalea de piña c/ leche condensada",
-        "Naranja"
+        "Flan de chocolate y merengue",
+        "Helado"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-10",
+      "dia_semana": "jueves",
+      "ensalada": "repollo blanco /cilantro",
+      "alternativa_1": "Huevo frito/longaniza con Porotos granados",
+      "alternativa_2": "Croqueta de carne y mozzarella con Charquicán de verduras",
+      "postres": [
+        "Fresas con crema",
+        "Queque de naranja y azúcar flor"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-11",
+      "dia_semana": "viernes",
+      "ensalada": "Lechuga con choclo",
+      "alternativa_1": "Sandwich lomito /palta/tomate con Porción papas fritas",
+      "alternativa_2": "Pastas Bontoux",
+      "postres": [
+        "Arroz con leche con canela en polvo",
+        "Jalea mosaico"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-14",
+      "dia_semana": "lunes",
+      "ensalada": "Ensalada surtida",
+      "alternativa_1": "Croqueta de pescado con salsa de puerros con Espirales al aglio",
+      "alternativa_2": "Vienesas con Arvejitas guisadas",
+      "postres": [
+        "Jalea limón con coco",
+        "Plátano"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-15",
+      "dia_semana": "martes",
+      "ensalada": "Consomé de pollo",
+      "alternativa_1": "Tomatican de Vacuno con Papas Fritas",
+      "alternativa_2": "Asado de cerdo c/salsa miel y tomillo con Arroz a la italiana",
+      "postres": [
+        "Tutti frutti",
+        "Helado"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-16",
+      "dia_semana": "miércoles",
+      "ensalada": "Repollo morado/choclo",
+      "alternativa_1": "Lasaña bolognesa",
+      "alternativa_2": "Pollo a la chorrillana con Puré leonesa",
+      "postres": [
+        "Panacota de duraznos y mermelada de durazno",
+        "Jalea bicolor con yogurth"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-17",
+      "dia_semana": "jueves",
+      "ensalada": "Lechuga c/palmitos y Tomate cherry",
+      "alternativa_1": "Pavo asado en salsa nogada con papa duqueza y verduras salteadas",
+      "alternativa_2": "Asado de vacuno con ssa champiñones con arroz tártaro",
+      "postres": [
+        "Torta velvet"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-18",
+      "dia_semana": "viernes",
+      "ensalada": "Ensalada toscana",
+      "alternativa_1": "Huevo a la mexicana con Puré de garbanzos",
+      "alternativa_2": "Fritos de acelga y zanahoria con Arroz húngaro",
+      "postres": [
+        "Puré de pera con merengue",
+        "Leche asada"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-21",
+      "dia_semana": "lunes",
+      "ensalada": "Lechuga c/rabanitos",
+      "alternativa_1": "Escalopa de vacuno con Arroz primavera",
+      "alternativa_2": "Strogonoff de ave con Espirales pesto",
+      "postres": [
+        "Helado",
+        "Cerezas"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-22",
+      "dia_semana": "martes",
+      "ensalada": "Sopa de carne con sémola",
+      "alternativa_1": "QUICHE DE JAMON,ESPINACA Y CHOCLO con Arroz a la griega",
+      "alternativa_2": "Merluza frita con Papas mayo",
+      "postres": [
+        "Macedonia de frutas",
+        "Tiramisú"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-23",
+      "dia_semana": "miércoles",
+      "ensalada": "Pepino c/aceitunas",
+      "alternativa_1": "Papas rellenas",
+      "alternativa_2": "Vienesas escabechadas con Puré de arvejitas",
+      "postres": [
+        "Sémola con leche y caramelo",
+        "Jalea c/fruta"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2026-12-24",
+      "dia_semana": "jueves",
+      "ensalada": "Lechuga c/brócoli",
+      "alternativa_1": "Salsa Alfredo con Spaghetti",
+      "alternativa_2": null,
+      "postres": [
+        "Durazno",
+        "Helado"
       ],
       "hay_menu": true
     }
