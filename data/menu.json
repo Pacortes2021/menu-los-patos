@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-25T15:38:57-03:00",
+  "generado": "2026-12-28T19:18:17-03:00",
   "fuente": "https://dise.udec.cl/?q=node/171",
-  "hoy": "2026-12-25",
-  "total_dias": 16,
+  "hoy": "2026-12-28",
+  "total_dias": 36,
   "dias": [
     {
       "fecha": "2026-12-01",
@@ -192,6 +192,246 @@
       "postres": [
         "Durazno",
         "Helado"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-05",
+      "dia_semana": "martes",
+      "ensalada": "Lechuga c/ rabanitos",
+      "alternativa_1": "Merluza apanada con arroz con arvejitas",
+      "alternativa_2": "Vienesas con Lentejas guisadas",
+      "postres": [
+        "Jalea frutilla con salsa yoguth",
+        "Merengón de plátano con nueces"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-06",
+      "dia_semana": "miércoles",
+      "ensalada": "tomate con albahaca",
+      "alternativa_1": "Tomatican de vacuno con Quífaros al perejil",
+      "alternativa_2": "1/2 Zapallito italiano relleno con verduras con Papas Fritas",
+      "postres": [
+        "Fresas maceradas con chantilly",
+        "helado"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-07",
+      "dia_semana": "jueves",
+      "ensalada": "Pepino cilantro",
+      "alternativa_1": "Pechuga de pollo a la king con Arroz criollo",
+      "alternativa_2": "Huevos fritos a la mexicana con Puré de garbanzos",
+      "postres": [
+        "Leche nevada",
+        "Compota mixta"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-08",
+      "dia_semana": "viernes",
+      "ensalada": "Lechuga con palmitos",
+      "alternativa_1": "Chuleta de cerdo asada con Pastas a la birmana",
+      "alternativa_2": "Soufflé de jurel con Papas mayo",
+      "postres": [
+        "Pajaritos",
+        "Jalea bicolor sémola"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-09",
+      "dia_semana": "sábado",
+      "ensalada": "Repollo blanco con choclo",
+      "alternativa_1": "Pizza pollo cebolla caramelizada morrón queso",
+      "alternativa_2": "Asado de vacuno a la jardinera con Arroz a la italiana",
+      "postres": [
+        "Arroz con leche",
+        "Duraznos"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-12",
+      "dia_semana": "martes",
+      "ensalada": "Pepino con aceitunas",
+      "alternativa_1": "Asado de cerdo a la catalana con arroz zanahoria",
+      "alternativa_2": "Hamburguesa napolitana con Puré de arvejitas",
+      "postres": [
+        "helado",
+        "Sandia"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-13",
+      "dia_semana": "miércoles",
+      "ensalada": "Tomate a la chilena",
+      "alternativa_1": "Pastel de choclo",
+      "alternativa_2": "Trutro de pollo Barbecue con Espirales Pesto",
+      "postres": [
+        "Puré de manzana con crema chantilly",
+        "Jalea mosaico"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-14",
+      "dia_semana": "jueves",
+      "ensalada": "Ensalada surtida",
+      "alternativa_1": "Porotos a lo pancho villa.",
+      "alternativa_2": ".Tortilla de acelgas con papas doradas al romero.",
+      "postres": [
+        "Melón",
+        "helado"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-15",
+      "dia_semana": "viernes",
+      "ensalada": "Mix repollo cilantro",
+      "alternativa_1": "Guiso de carne con porotos verdes con mostacciolli al aglio",
+      "alternativa_2": "Merluza a la vizcaína con Arroz a sol",
+      "postres": [
+        "Queque tres leches",
+        "Huesillos con mote"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-16",
+      "dia_semana": "sábado",
+      "ensalada": "Toscana",
+      "alternativa_1": "Sand. lomito lechuga, tomate mayo con papas fritas",
+      "alternativa_2": "Pechuga de pollo arvejada con Corbatitas en salsa",
+      "postres": [
+        "Tutti frutti",
+        "Sémola con leche con salsa caramelo"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-19",
+      "dia_semana": "martes",
+      "ensalada": "Lechuga con zanahoria",
+      "alternativa_1": "Salsa Boloñesa con Spaghetti perejil",
+      "alternativa_2": "Vienesa/huevo con Lentejas a la parmesana",
+      "postres": [
+        "helado",
+        "Cerezas"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-20",
+      "dia_semana": "miércoles",
+      "ensalada": "Tomate con porotos verdes",
+      "alternativa_1": "Pescado frito con Puré leonesa",
+      "alternativa_2": "Cuadritos de pollo al curry con arroz a la griega",
+      "postres": [
+        "Durazno",
+        "Jalea bicolor con coco rallado"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-21",
+      "dia_semana": "jueves",
+      "ensalada": "Apio con cilantro",
+      "alternativa_1": "Lasaña de pollo al pesto",
+      "alternativa_2": "Strogonoff de vacuno con patelera de choclo",
+      "postres": [
+        "Natilla lúcuma con crema pastelera",
+        "Pie de limón"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-22",
+      "dia_semana": "viernes",
+      "ensalada": "Pepino con choclo",
+      "alternativa_1": "Croqueta de jurel y avena con Salpicón de verduras",
+      "alternativa_2": "Longaniza escabechada con Puré de garbanzos",
+      "postres": [
+        "Sandia",
+        "Suspiro limeño"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-23",
+      "dia_semana": "sábado",
+      "ensalada": "Ensalada de la huerta",
+      "alternativa_1": "Completo alemán con papas fritas",
+      "alternativa_2": "Pollo crispy con Espirales en salsa",
+      "postres": [
+        "Flan vainilla salsa caramelo",
+        "Jalea limón con merengue"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-26",
+      "dia_semana": "martes",
+      "ensalada": "Pepino arvejitas",
+      "alternativa_1": "Chuleta de cerdo a la mostaza con Arroz sol",
+      "alternativa_2": "Hamburguesa de vacuno con Porotos granados",
+      "postres": [
+        "helado",
+        "Natilla de chocolate almendras con crema chantilly"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-27",
+      "dia_semana": "miércoles",
+      "ensalada": "Repollo morado con choclo",
+      "alternativa_1": "Salsa Alfredo con Espirales al perejil",
+      "alternativa_2": "Croqueta de jurel con Puré a la piedra",
+      "postres": [
+        "Frutillas con crema",
+        "Jalea mosaico"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-28",
+      "dia_semana": "jueves",
+      "ensalada": "Zanahoria/coliflor",
+      "alternativa_1": "Pollo a la milanesa con Arroz chaufán",
+      "alternativa_2": "Huevos fritos con charquican de verduras",
+      "postres": [
+        "Leche asada",
+        "Calzones rotos"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-29",
+      "dia_semana": "viernes",
+      "ensalada": "Lechuga con rabanitos",
+      "alternativa_1": "Lasagna bolognesa",
+      "alternativa_2": null,
+      "postres": [
+        "Carolin cacao con salsa frambuesa",
+        "Sandía"
+      ],
+      "hay_menu": true
+    },
+    {
+      "fecha": "2027-01-30",
+      "dia_semana": "sábado",
+      "ensalada": "Tomate a la chilena",
+      "alternativa_1": "Pechuga de pollo escabechada con Papas fritas",
+      "alternativa_2": null,
+      "postres": [
+        "Helado",
+        "Macedonia"
       ],
       "hay_menu": true
     }
